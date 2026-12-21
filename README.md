@@ -2,6 +2,8 @@
 
 I build open-source software for personal productivity, offline access and practical everyday workflows. My projects focus on local data ownership and ease of use.
 
+[Developer portfolio](https://drsenkuishigami.github.io/)
+
 ## Projects
 
 | Project | Description | Website |
